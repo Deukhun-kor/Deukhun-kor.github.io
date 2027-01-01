@@ -1,0 +1,170 @@
+{
+  "source": {
+    "label": "CV (2023-01-04)",
+    "file_name": "CV_Deukhun Kim (2023.01.04).docx",
+    "updated": "2023-01-04"
+  },
+  "teaching": [
+    {
+      "id": "cv2023-teaching-ajou",
+      "start": "2021-03",
+      "end": "2022-02",
+      "title_en": "Lecturer for Special Affairs",
+      "title_ko": "아주대학교 강의 경력",
+      "institution_en": "Department of Cyber Security, Ajou University",
+      "institution_ko": "아주대학교 사이버보안학과",
+      "courses_en": [
+        "Cyber Security Ethics",
+        "Cyber Security Control",
+        "Cloud Service Security",
+        "Special Lecture on Cyber Security Cases"
+      ],
+      "courses_ko": [
+        "Cyber Security Ethics",
+        "Cyber Security Control",
+        "Cloud Service Security",
+        "Special Lecture on Cyber Security Cases"
+      ],
+      "source_pages": [
+        6
+      ]
+    },
+    {
+      "id": "cv2023-teaching-dsa",
+      "start": "2022-10-19",
+      "end": "2022-10-21",
+      "title_en": "Information-Oriented Lecture for Defense Security Agency (DSA)",
+      "title_ko": "Defense Security Agency (DSA) 대상 정보화 교육",
+      "institution_en": "SEC Security Research Institute",
+      "institution_ko": "SEC Security Research Institute",
+      "source_pages": [
+        6
+      ]
+    },
+    {
+      "id": "cv2023-teaching-sejong",
+      "start": "2019-04-16",
+      "end": "2019-08-27",
+      "title_en": "Information-Oriented Lecture, 25th Sejong National Strategic Training Course",
+      "title_ko": "제25기 세종국가전략연수과정 정보화 교육",
+      "institution_en": "The Sejong Research Institute",
+      "institution_ko": "세종연구소",
+      "source_pages": [
+        6
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "id": "cv2023-talk-netsec",
+      "date": "2022-04-22",
+      "title_en": "Data Security Technologies for Precision Medicine: Innovative approaches",
+      "title_ko": "Data Security Technologies for Precision Medicine: Innovative approaches",
+      "event_en": "The 28th Network Security Conference Korea (2022 NetSec-KR)",
+      "event_ko": "제28회 NetSec-KR (2022)",
+      "location_en": "COEX, Seoul, Korea",
+      "location_ko": "서울 코엑스",
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "cv2023-talk-stride",
+      "date": "2022-11-17",
+      "title_en": "STRIDE-based Security Threat Modeling",
+      "title_ko": "STRIDE-based Security Threat Modeling",
+      "event_en": "Security Technology Seminar by Inviting External Experts, Ministry of Unification",
+      "event_ko": "통일부 외부 전문가 초청 보안기술 세미나",
+      "location_en": "Government Complex-Seoul, Korea",
+      "location_ko": "정부서울청사",
+      "source_pages": [
+        9
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "phd",
+      "degree_en": "Ph.D. in Computer Engineering",
+      "degree_ko": "공학박사 · 컴퓨터공학",
+      "institution_en": "Ajou University",
+      "institution_ko": "아주대학교",
+      "graduated": "2021-08",
+      "thesis_en": "Design of Secure Authentication and Data Sharing Schemes in Precision Medicine and Electronic Prescription Systems",
+      "thesis_ko": "Design of Secure Authentication and Data Sharing Schemes in Precision Medicine and Electronic Prescription Systems",
+      "supervisor_en": "Jin Kwak",
+      "supervisor_ko": "Jin Kwak",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "ms",
+      "degree_en": "M.S. in Information Security",
+      "degree_ko": "석사 · 정보보호",
+      "institution_en": "Soonchunhyang University",
+      "institution_ko": "순천향대학교",
+      "graduated": "2015-08",
+      "thesis_en": "Authentication and Data Management Scheme for Secure Multi-Cloud Service",
+      "thesis_ko": "Authentication and Data Management Scheme for Secure Multi-Cloud Service",
+      "supervisor_en": "Seonyoung Lee",
+      "supervisor_ko": "Seonyoung Lee",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "bs",
+      "degree_en": "B.S. in Information Security",
+      "degree_ko": "학사 · 정보보호",
+      "institution_en": "Soonchunhyang University",
+      "institution_ko": "순천향대학교",
+      "graduated": "2013-08",
+      "thesis_en": "Simulation of Secure Communication in Advanced Metering Infrastructure",
+      "thesis_ko": "Simulation of Secure Communication in Advanced Metering Infrastructure",
+      "supervisor_en": "Jin Kwak",
+      "supervisor_ko": "Jin Kwak",
+      "source_pages": [
+        1
+      ]
+    }
+  ],
+  "memberships": [
+    {
+      "id": "cv2023-membership-kiisc",
+      "organization_en": "Korea Institute of Information Security & Cryptology (KIISC)",
+      "organization_ko": "한국정보보호학회 (KIISC)",
+      "type_en": "Life member",
+      "type_ko": "종신회원",
+      "start": "2012-06",
+      "source_pages": [
+        7
+      ]
+    },
+    {
+      "id": "cv2023-membership-ksii",
+      "organization_en": "Korean Society for Internet Information (KSII)",
+      "organization_ko": "한국인터넷정보학회 (KSII)",
+      "type_en": "Life member",
+      "type_ko": "종신회원",
+      "start": "2017-06",
+      "source_pages": [
+        7
+      ]
+    },
+    {
+      "id": "cv2023-membership-kips",
+      "organization_en": "Korea Information Processing Society (KIPS)",
+      "organization_ko": "한국정보처리학회 (KIPS)",
+      "type_en": "Associate member",
+      "type_ko": "준회원",
+      "start": "2013-11",
+      "record_as_of": "2023-01-04",
+      "notes_en": "Membership recorded in the January 2023 CV.",
+      "notes_ko": "2023년 1월 CV에 기재된 회원 경력입니다.",
+      "source_pages": [
+        7
+      ]
+    }
+  ]
+}

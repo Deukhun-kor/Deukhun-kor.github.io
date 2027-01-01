@@ -1,0 +1,56 @@
+{
+  "as_of": "2027-01-01",
+  "source_url": "https://isaa.re.kr/members/profile/238",
+  "source_pages": 21,
+  "profile_source_total": 206,
+  "cv_added_records": 6,
+  "cv_added_projects": 27,
+  "academic_records": 187,
+  "projects": 52,
+  "catalog_total": 239,
+  "year_min": 2012,
+  "year_max": 2026,
+  "counts_by_type": {
+    "patent": 42,
+    "journal_international": 10,
+    "conference_international": 26,
+    "award": 24,
+    "conference_domestic": 64,
+    "journal_domestic": 5,
+    "technology_transfer": 7,
+    "journal_international_non_sci": 3,
+    "software": 6
+  },
+  "counts_by_year": {
+    "2026": 26,
+    "2025": 15,
+    "2024": 23,
+    "2023": 21,
+    "2022": 16,
+    "2021": 8,
+    "2020": 17,
+    "2019": 16,
+    "2018": 9,
+    "2017": 10,
+    "2016": 4,
+    "2015": 6,
+    "2014": 8,
+    "2013": 3,
+    "2012": 5
+  },
+  "project_status_counts": {
+    "active": 6,
+    "completed": 45,
+    "unspecified": 1
+  },
+  "date_missing": [],
+  "cv_month_enriched": [
+    5,
+    1,
+    2,
+    3,
+    4
+  ],
+  "all_original_profile_items_preserved": true,
+  "duplicates_by_id": false
+}
