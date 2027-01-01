@@ -149,7 +149,6 @@ a.area-card:hover { border-color: #ddbdcc; background: var(--wash); }
 .degree-thesis { max-width: 780px; padding-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.9; }
 .membership-list { display: grid; gap: 0; margin-bottom: 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
 .membership-list li { padding: 18px 0; border-bottom: 1px solid var(--line); color: var(--text); font-size: 15px; }
-.membership-list li::before { content: '·'; margin-right: 13px; color: #a99da5; }
 .teaching-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .teaching-card { min-width: 0; padding: 27px 29px; border: 1px solid var(--line); }
 .teaching-date { margin-bottom: 13px; color: var(--accent); font-size: 14px; font-variant-numeric: tabular-nums; }
