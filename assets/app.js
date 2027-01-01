@@ -102,31 +102,114 @@
     const menuButton = document.querySelector('.menu-toggle');
     const controlledId = menuButton && menuButton.getAttribute('aria-controls');
     const menu = document.getElementById(controlledId || 'site-menu');
+    const header = document.querySelector('.site-header');
+    const navLinks = Array.from(document.querySelectorAll('.primary-nav a[data-nav]'));
+    const desktop = window.matchMedia ? window.matchMedia('(min-width: 901px)') : null;
+    const hoverPointer = window.matchMedia ? window.matchMedia('(hover: hover) and (pointer: fine)') : null;
+    const isDesktop = () => Boolean(desktop && desktop.matches);
+    const canHover = () => isDesktop() && Boolean(hoverPointer && hoverPointer.matches);
+    let closeTimer = null;
+    let activeTrigger = null;
+    let openingMethod = null;
+    let pointerInput = false;
+    let suppressFocusOpen = false;
+    const cancelClose = () => {
+      if (closeTimer !== null) window.clearTimeout(closeTimer);
+      closeTimer = null;
+    };
     updateMenuLabel = () => {
       if (!menuButton) return;
       const open = menu && !menu.hidden;
       const labels = strings();
       menuButton.setAttribute('aria-label', labels[open ? 'closeMenu' : 'openMenu'] || (open ? 'Close menu' : 'Open menu'));
     };
-    const setMenu = (open, restoreFocus = false) => {
+    const menuColumns = menu ? Array.from(menu.querySelectorAll('.menu-column[data-menu-group]')) : [];
+    const columnFor = trigger => {
+      const groups = String(trigger.dataset.nav || '').split(/[\s,]+/);
+      return menuColumns.find(column => String(column.dataset.menuGroup || '').split(/[\s,]+/).some(group => groups.includes(group)));
+    };
+    const setMenu = (open, { trigger = null, method = 'button', restoreFocus = false } = {}) => {
       if (!menuButton || !menu) return;
+      cancelClose();
+      const returnTarget = activeTrigger || menuButton;
+      activeTrigger = open ? trigger : null;
+      openingMethod = open ? method : null;
       menu.hidden = !open;
       menu.classList.toggle('is-open', open);
       menuButton.setAttribute('aria-expanded', String(open));
+      navLinks.forEach(link => link.setAttribute('aria-expanded', String(open && link === activeTrigger)));
+      if (open && trigger) {
+        const selected = columnFor(trigger);
+        menuColumns.forEach(column => column.classList.toggle('is-active', column === selected));
+      } else highlightNavigation();
       updateMenuLabel();
-      if (restoreFocus) menuButton.focus();
+      if (restoreFocus) {
+        // Restoring Escape focus must not immediately reopen its disclosure.
+        suppressFocusOpen = true;
+        try { returnTarget.focus(); } finally { suppressFocusOpen = false; }
+      }
     };
     if (menuButton && menu) {
+      navLinks.forEach(link => {
+        link.setAttribute('aria-haspopup', 'true');
+        link.setAttribute('aria-controls', menu.id || controlledId || 'site-menu');
+        listen(link, 'pointerenter', event => {
+          if (canHover() && event.pointerType !== 'touch') setMenu(true, { trigger: link, method: 'pointer' });
+        });
+        listen(link, 'focus', () => {
+          if (isDesktop() && !pointerInput && !suppressFocusOpen) setMenu(true, { trigger: link, method: 'keyboard' });
+        });
+        listen(link, 'keydown', event => {
+          if (event.key !== 'ArrowDown' || !isDesktop()) return;
+          event.preventDefault();
+          pointerInput = false;
+          setMenu(true, { trigger: link, method: 'keyboard' });
+          const firstLink = (columnFor(link) || menu).querySelector('a');
+          if (firstLink) firstLink.focus();
+        });
+        // The top-level anchors retain their ordinary navigation behavior.
+        listen(link, 'click', () => setMenu(false));
+      });
       setMenu(false);
       listen(menuButton, 'click', () => setMenu(menu.hidden));
       listen(menu, 'click', event => {
         if (event.target.closest && event.target.closest('a')) setMenu(false);
       });
+      const withinMenu = target => menu.contains(target) || menuButton.contains(target) || navLinks.some(link => link.contains(target));
+      listen(document, 'pointerdown', () => { pointerInput = true; });
       listen(document, 'keydown', event => {
-        if (event.key === 'Escape' && !menu.hidden) setMenu(false, true);
+        pointerInput = false;
+        if (event.key === 'Escape' && !menu.hidden) {
+          if (event.preventDefault) event.preventDefault();
+          setMenu(false, { restoreFocus: true });
+        }
       });
       listen(document, 'click', event => {
-        if (!menu.hidden && !menu.contains(event.target) && !menuButton.contains(event.target)) setMenu(false);
+        if (!menu.hidden && !withinMenu(event.target)) setMenu(false);
+      });
+      listen(document, 'focusin', event => {
+        if (!menu.hidden && !withinMenu(event.target)) setMenu(false);
+        else if (!menu.hidden) cancelClose();
+      });
+      listen(header, 'pointerenter', cancelClose);
+      listen(menu, 'pointerenter', cancelClose);
+      listen(header, 'pointerleave', event => {
+        if (menu.hidden || !canHover() || event.pointerType === 'touch') return;
+        if (event.relatedTarget && header.contains(event.relatedTarget)) return;
+        if (openingMethod === 'keyboard' && header.contains(document.activeElement)) return;
+        cancelClose();
+        closeTimer = window.setTimeout(() => setMenu(false), 180);
+      });
+      const modeChanged = () => {
+        cancelClose();
+        if (!menu.hidden && openingMethod !== 'button' && (!isDesktop() || (openingMethod === 'pointer' && !canHover()))) setMenu(false);
+      };
+      [desktop, hoverPointer].forEach(query => {
+        if (query && query.addEventListener) listen(query, 'change', modeChanged);
+        else if (query && query.addListener) {
+          query.addListener(modeChanged);
+          listeners.push(() => query.removeListener(modeChanged));
+        }
       });
     }
     document.querySelectorAll('.language-toggle').forEach(button => {
@@ -136,6 +219,7 @@
     highlightNavigation();
     document.querySelectorAll('[data-current-year], #current-year').forEach(element => { element.textContent = String(new Date().getFullYear()); });
     dispose = () => {
+      cancelClose();
       listeners.splice(0).forEach(remove => remove());
       updateMenuLabel = () => {};
     };
