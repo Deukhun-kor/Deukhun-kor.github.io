@@ -115,16 +115,20 @@
       const haystack = normalize(values);
       return tokens.every(token => haystack.includes(token));
     }
-    function authorLine(authors) {
-      const value = text(authors), line = node('p', 'catalog-authors');
+    function appendHighlightedName(element, authors) {
+      // Keep every name and separator in source order; only add emphasis in place.
+      const value = text(authors);
       const expression = /Deuk[\s-]?Hun\s+Kim|김\s*득\s*훈/gi;
       let match, offset = 0;
       while ((match = expression.exec(value))) {
-        line.append(document.createTextNode(value.slice(offset, match.index)), node('strong', '', match[0]));
+        element.append(document.createTextNode(value.slice(offset, match.index)), node('strong', '', match[0]));
         offset = match.index + match[0].length;
       }
-      line.append(document.createTextNode(value.slice(offset)));
-      return line;
+      element.append(document.createTextNode(value.slice(offset)));
+      return element;
+    }
+    function authorLine(authors) {
+      return appendHighlightedName(node('p', 'catalog-authors'), authors);
     }
     function venueLine(record) {
       const parts = [text(record.venue)];
@@ -137,6 +141,7 @@
     function extraDetails(record) {
       const rows = [];
       ['awardees', 'organizer', 'institution', 'program_number'].forEach(key => {
+        if (key === 'awardees' && text(record[key]) === text(record.authors)) return;
         if (text(record[key])) rows.push({ label: t()[key], value: text(record[key]) });
       });
       [record.details, record.metadata].forEach(source => {
@@ -171,7 +176,7 @@
       const rows = extraDetails(record);
       if (rows.length) {
         const details = node('dl', 'catalog-record-details');
-        rows.forEach(row => details.append(node('dt', '', row.label), node('dd', '', row.value)));
+        rows.forEach(row => details.append(node('dt', '', row.label), appendHighlightedName(node('dd'), row.value)));
         item.append(details);
       }
       const note = language() === 'ko' ? record.notes_ko || record.notes : record.notes_en || record.notes;

@@ -1183,7 +1183,7 @@
     "year_basis": "source_date",
     "date": "2026-05-07",
     "title": "한국정보보호학회 2026 하계학술대회 최우수논문상(행정안전부 장관상)",
-    "authors": "김득훈, 유진, 곽진",
+    "authors": "유진, 김득훈, 곽진",
     "venue": "",
     "volume": "",
     "issue": "",
@@ -1196,7 +1196,7 @@
     "patent_number": "",
     "program_number": "",
     "institution": "",
-    "awardees": "김득훈, 유진, 곽진",
+    "awardees": "유진, 김득훈, 곽진",
     "organizer": "한국정보보호학회",
     "award_work": "논문명 : A2A 프로토콜에서 보안강화를 위한 JWT 서명 기반 바인딩 기법",
     "location": "",
@@ -1224,7 +1224,9 @@
         "label": "Awarded work",
         "value": "논문명 : A2A 프로토콜에서 보안강화를 위한 JWT 서명 기반 바인딩 기법"
       }
-    ]
+    ],
+    "author_source_id": "isaa-profile-238-183",
+    "author_order_basis": "awarded_publication"
   },
   {
     "id": "isaa-profile-238-178",
@@ -1622,7 +1624,7 @@
     "year_basis": "source_date",
     "date": "2025-06-24",
     "title": "2025년도 한국정보보호학회 하계학술대회 우수논문상(국가보안기술연구소 소장상)",
-    "authors": "김득훈, 김태우, 송유래, 곽진",
+    "authors": "김태우, 송유래, 김득훈, 곽진",
     "venue": "",
     "volume": "",
     "issue": "",
@@ -1635,7 +1637,7 @@
     "patent_number": "",
     "program_number": "",
     "institution": "",
-    "awardees": "김득훈, 김태우, 송유래, 곽진",
+    "awardees": "김태우, 송유래, 김득훈, 곽진",
     "organizer": "한국정보보호학회",
     "award_work": "논문명 : 제로 트러스트 기반 전기차 충전 인프라보안 적용 방안",
     "location": "",
@@ -1663,7 +1665,9 @@
         "label": "Awarded work",
         "value": "논문명 : 제로 트러스트 기반 전기차 충전 인프라보안 적용 방안"
       }
-    ]
+    ],
+    "author_source_id": "isaa-profile-238-171",
+    "author_order_basis": "awarded_publication"
   },
   {
     "id": "isaa-profile-238-169",
@@ -1674,7 +1678,7 @@
     "year_basis": "source_date",
     "date": "2025-05-30",
     "title": "한국정보처리학회 ASK 2025 우수논문상 수상(한국인터넷진흥원 원장상)",
-    "authors": "김득훈, 김태우, 송유래, 곽진",
+    "authors": "김태우, 송유래, 김득훈, 곽진",
     "venue": "",
     "volume": "",
     "issue": "",
@@ -1687,7 +1691,7 @@
     "patent_number": "",
     "program_number": "",
     "institution": "",
-    "awardees": "김득훈, 김태우, 송유래, 곽진",
+    "awardees": "김태우, 송유래, 김득훈, 곽진",
     "organizer": "한국정보처리학회",
     "award_work": "논문명 : 전기차 충전 인프라 보안 사고사례 및 취약점 분석",
     "location": "",
@@ -1715,7 +1719,9 @@
         "label": "Awarded work",
         "value": "논문명 : 전기차 충전 인프라 보안 사고사례 및 취약점 분석"
       }
-    ]
+    ],
+    "author_source_id": "isaa-profile-238-167",
+    "author_order_basis": "awarded_publication"
   },
   {
     "id": "isaa-profile-238-168",
@@ -2753,7 +2759,7 @@
     "year_basis": "source_date",
     "date": "2024-06-20",
     "title": "2024년도 한국정보보호학회 하계학술대회 정보보호학회장상",
-    "authors": "김득훈, 송유래, 정인수, 곽진",
+    "authors": "정인수, 송유래, 김득훈, 곽진",
     "venue": "",
     "volume": "",
     "issue": "",
@@ -2766,7 +2772,7 @@
     "patent_number": "",
     "program_number": "",
     "institution": "",
-    "awardees": "김득훈, 송유래, 정인수, 곽진",
+    "awardees": "정인수, 송유래, 김득훈, 곽진",
     "organizer": "한국정보보호학회",
     "award_work": "논문명 : 스마트팩토리 Blended Threat 자동 대응체계 개선을 위한 플레이북 오탐 패턴 분석 프로세스 연구",
     "location": "",
@@ -2794,7 +2800,9 @@
         "label": "Awarded work",
         "value": "논문명 : 스마트팩토리 Blended Threat 자동 대응체계 개선을 위한 플레이북 오탐 패턴 분석 프로세스 연구"
       }
-    ]
+    ],
+    "author_source_id": "isaa-profile-238-145",
+    "author_order_basis": "awarded_publication"
   },
   {
     "id": "isaa-profile-238-143",
@@ -3488,7 +3496,7 @@
     "year_basis": "source_date",
     "date": "2023-11-03",
     "title": "한국정보처리학회 ACK2023(추계학술발표대회) 장려상",
-    "authors": "김득훈, 정인수, 곽진",
+    "authors": "박민서, 정인수, 김득훈, 곽진",
     "venue": "",
     "volume": "",
     "issue": "",
@@ -3501,7 +3509,7 @@
     "patent_number": "",
     "program_number": "",
     "institution": "",
-    "awardees": "김득훈, 정인수, 곽진",
+    "awardees": "정인수, 김득훈, 곽진",
     "organizer": "한국정보처리학회",
     "award_work": "논문명 : 스마트워치 저성능 하드웨어에서 발생 가능한 보안위협 도출",
     "location": "",
@@ -3529,7 +3537,9 @@
         "label": "Awarded work",
         "value": "논문명 : 스마트워치 저성능 하드웨어에서 발생 가능한 보안위협 도출"
       }
-    ]
+    ],
+    "author_source_id": "isaa-profile-238-127",
+    "author_order_basis": "awarded_publication"
   },
   {
     "id": "isaa-profile-238-124",
@@ -3540,7 +3550,7 @@
     "year_basis": "source_date",
     "date": "2023-11-03",
     "title": "한국정보처리학회 ACK2023(추계학술발표대회) 우수논문상",
-    "authors": "김득훈, 정인수, 곽진",
+    "authors": "정인수, 김득훈, 곽진",
     "venue": "",
     "volume": "",
     "issue": "",
@@ -3553,7 +3563,7 @@
     "patent_number": "",
     "program_number": "",
     "institution": "",
-    "awardees": "김득훈, 정인수, 곽진",
+    "awardees": "정인수, 김득훈, 곽진",
     "organizer": "한국정보처리학회",
     "award_work": "논문명 : 스마트팩토리 IT 및 OT 영역 내 보안위협 관련 데이터 통합 처리 및 관리 아키텍처",
     "location": "",
@@ -3581,7 +3591,9 @@
         "label": "Awarded work",
         "value": "논문명 : 스마트팩토리 IT 및 OT 영역 내 보안위협 관련 데이터 통합 처리 및 관리 아키텍처"
       }
-    ]
+    ],
+    "author_source_id": "isaa-profile-238-126",
+    "author_order_basis": "awarded_publication"
   },
   {
     "id": "isaa-profile-238-123",
@@ -3833,7 +3845,7 @@
     "year_basis": "source_date",
     "date": "2023-06-22",
     "title": "2023년 한국정보보호학회 하계학술대회 국가보안기술연구소 소장상",
-    "authors": "김득훈, 송유래, 곽진",
+    "authors": "송유래, 김득훈, 곽진",
     "venue": "",
     "volume": "",
     "issue": "",
@@ -3846,7 +3858,7 @@
     "patent_number": "",
     "program_number": "",
     "institution": "",
-    "awardees": "김득훈, 송유래, 곽진",
+    "awardees": "송유래, 김득훈, 곽진",
     "organizer": "한국정보보호학회",
     "award_work": "논문명 : IoBE 내 보안위협 대응을 위한 워크플로우",
     "location": "",
@@ -3874,7 +3886,9 @@
         "label": "Awarded work",
         "value": "논문명 : IoBE 내 보안위협 대응을 위한 워크플로우"
       }
-    ]
+    ],
+    "author_source_id": "isaa-profile-238-120",
+    "author_order_basis": "awarded_publication"
   },
   {
     "id": "isaa-profile-238-117",
@@ -6685,7 +6699,7 @@
     "year_basis": "source_date",
     "date": "2019-04-26",
     "title": "2019년도 한국인터넷정보학회 춘계학술발표대회 우수논문상",
-    "authors": "김득훈, 곽진",
+    "authors": "고영민, 김득훈, 곽진",
     "venue": "",
     "volume": "",
     "issue": "",
@@ -6726,7 +6740,9 @@
         "label": "Awarded work",
         "value": "논문명 : ICS 사이버 공격 동향 분석"
       }
-    ]
+    ],
+    "author_source_id": "isaa-profile-238-60",
+    "author_order_basis": "awarded_publication"
   },
   {
     "id": "isaa-profile-238-55",
