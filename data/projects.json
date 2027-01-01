@@ -16,7 +16,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1776",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 189,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제.",
+    "notes": "",
     "researchers": "김득훈 / Lelisa Adeba Jilcha / 정인수 / 송유래 / 김태우 / 남장우 / 유진",
     "co_organizations": "가천대 이태진 교수 연구실",
     "source_metadata": [
@@ -71,7 +71,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1794",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 180,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "Lelisa Adeba Jilcha / 김득훈 / 김태우 / 송유래",
     "co_organizations": null,
     "source_metadata": [
@@ -114,7 +114,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1795",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 179,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제.",
+    "notes": "",
     "researchers": "김득훈 / Lelisa Adeba Jilcha / 정인수 / 송유래 / 김태우 / 남장우 / 유진",
     "co_organizations": null,
     "source_metadata": [
@@ -165,7 +165,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1817",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 165,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제.",
+    "notes": "",
     "researchers": "김득훈 / Lelisa Adeba Jilcha / 정인수 / 송유래 / 김태우 / 남장우 / 유진 / 이서희",
     "co_organizations": null,
     "source_metadata": [
@@ -216,7 +216,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1835",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 152,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제.",
+    "notes": "",
     "researchers": "김득훈 / 정인수 / 송유래 / 김태우",
     "co_organizations": null,
     "source_metadata": [
@@ -267,7 +267,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1847",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 141,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음.",
+    "notes": "",
     "researchers": "김득훈 / 정인수 / 송유래 / 김태우 / 남장우 / 유진 / 이서희 / 박병하",
     "co_organizations": null,
     "source_metadata": [
@@ -314,7 +314,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1852",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 136,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "김득훈 / 송유래 / 이철호 / 정인수",
     "co_organizations": null,
     "source_metadata": [
@@ -357,7 +357,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1854",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 135,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제.",
+    "notes": "",
     "researchers": "김득훈 / Lelisa Adeba Jilcha / 정인수 / 송유래 / 김태우 / 남장우 / 유진 / 이서희",
     "co_organizations": null,
     "source_metadata": [
@@ -408,7 +408,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1903",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 103,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "김득훈 / 김의진 / 송유래 / 정인수",
     "co_organizations": null,
     "source_metadata": [
@@ -458,8 +458,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "isaa-1902",
@@ -478,7 +478,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1902",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 104,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "김득훈 / 김의진 / 송유래 / 정인수",
     "co_organizations": null,
     "source_metadata": [
@@ -528,8 +528,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "cv2023-project-1",
@@ -593,7 +593,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1938",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 93,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "김득훈 / 김의진 / 송유래 / 이민경 / 정인수 / 정해선",
     "co_organizations": null,
     "source_metadata": [
@@ -643,8 +643,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "isaa-1956",
@@ -663,7 +663,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1956",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 86,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "Lelisa Adeba Jilcha / 김득훈 / 김의진 / 송유래 / 이민경 / 정인수 / 정해선",
     "co_organizations": null,
     "source_metadata": [
@@ -713,8 +713,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "isaa-1960",
@@ -733,7 +733,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1960",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 85,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "김득훈 / 김의진 / 이민경 / 정해선",
     "co_organizations": null,
     "source_metadata": [
@@ -783,8 +783,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "isaa-1970",
@@ -803,7 +803,7 @@
     "source_url": "https://isaa.re.kr/research/projects/1970",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 79,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "김득훈 / 김의진 / 이민경 / 정해선",
     "co_organizations": null,
     "source_metadata": [
@@ -853,8 +853,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "isaa-2029",
@@ -873,7 +873,7 @@
     "source_url": "https://isaa.re.kr/research/projects/2029",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 61,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "고주성 / 김득훈 / 김의진 / 이민경 / 정해선 / 조정석 / 최슬기",
     "co_organizations": null,
     "source_metadata": [
@@ -923,8 +923,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "isaa-2039",
@@ -943,7 +943,7 @@
     "source_url": "https://isaa.re.kr/research/projects/2039",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 56,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "Lelisa Adeba Jilcha / 김득훈 / 김의진 / 송유래 / 이민경 / 정인수 / 정해선",
     "co_organizations": null,
     "source_metadata": [
@@ -993,8 +993,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "isaa-2037",
@@ -1013,7 +1013,7 @@
     "source_url": "https://isaa.re.kr/research/projects/2037",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 57,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "고주성 / 김득훈 / 김의진 / 이민경 / 정해선 / 조정석 / 최슬기",
     "co_organizations": null,
     "source_metadata": [
@@ -1063,8 +1063,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "cv2023-project-14",
@@ -1128,7 +1128,7 @@
     "source_url": "https://isaa.re.kr/research/projects/2064",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 45,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "고주성 / 김득훈 / 조정석 / 최슬기",
     "co_organizations": null,
     "source_metadata": [
@@ -1178,8 +1178,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "isaa-2063",
@@ -1198,7 +1198,7 @@
     "source_url": "https://isaa.re.kr/research/projects/2063",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 46,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "고주성 / 김득훈 / 조정석 / 최슬기",
     "co_organizations": null,
     "source_metadata": [
@@ -1248,8 +1248,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "cv2023-project-11",
@@ -1313,7 +1313,7 @@
     "source_url": "https://isaa.re.kr/research/projects/2065",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 44,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "고주성 / 김득훈 / 조정석 / 최슬기",
     "co_organizations": null,
     "source_metadata": [
@@ -1363,8 +1363,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "isaa-2096",
@@ -1383,7 +1383,7 @@
     "source_url": "https://isaa.re.kr/research/projects/2096",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 39,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "고주성 / 김득훈 / 김의진 / 박병주 / 박인규 / 배원일 / 우시재 / 이민경 / 이은지 / 정해선 / 조정석 / 최석준 / 최슬기",
     "co_organizations": null,
     "source_metadata": [
@@ -1433,8 +1433,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "cv2023-project-17",
@@ -1498,7 +1498,7 @@
     "source_url": "https://isaa.re.kr/research/projects/2100",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 38,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "고주성 / 김득훈 / 박병주 / 박인규 / 배원일 / 우시재 / 이은지 / 조정석 / 최석준 / 최슬기",
     "co_organizations": null,
     "source_metadata": [
@@ -1548,8 +1548,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "cv2023-project-19",
@@ -1748,7 +1748,7 @@
     "source_url": "https://isaa.re.kr/research/projects/2135",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 33,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "고주성 / 김득훈 / 박병주 / 박인규 / 배원일 / 우시재 / 이은지 / 조정석 / 최석준 / 최슬기",
     "co_organizations": null,
     "source_metadata": [
@@ -1798,8 +1798,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "cv2023-project-24",
@@ -1863,7 +1863,7 @@
     "source_url": "https://isaa.re.kr/research/projects/2143",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 32,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "김득훈 / 박병주 / 박인규 / 배원일 / 우시재 / 이은지 / 최석준 / 최슬기",
     "co_organizations": null,
     "source_metadata": [
@@ -1913,8 +1913,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "cv2023-project-26",
@@ -2338,7 +2338,7 @@
     "source_url": "https://isaa.re.kr/research/projects/2205",
     "metadata_source_url": "https://isaa.re.kr/members/profile/238",
     "source_record_number": 23,
-    "notes": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
+    "notes": "",
     "researchers": "김대현 / 김득훈 / 류호석 / 박수민 / 최성호 / 최슬기",
     "co_organizations": null,
     "source_metadata": [
@@ -2388,8 +2388,8 @@
       }
     ],
     "source_label": "ISAA Lab. profile; CV (2023-01-04)",
-    "notes_ko": "공식 개인 프로필의 Projects 항목과 연구원 명단에 근거한 참여과제. 연구책임자는 원문에 표시되지 않아 추정하지 않음. 공식 영문 과제명이 제공되지 않아 한국어 과제명을 유지.",
-    "notes_en": "Project period follows the laboratory profile. The English title and research role are supplemented from the CV dated 2023-01-04."
+    "notes_ko": "",
+    "notes_en": ""
   },
   {
     "id": "cv2023-project-36",
